@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chennai Property Consultant | Premium Real Estate Services</title>
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Add this to your HTML -->
+
+<div id="preloader">
+    <div class="morph-loader">
+        
+        <!-- Morphing Shapes -->
+        <div class="morph-container">
+            <div class="morph-shape"></div>
+            <div class="morph-icon">
+                <i class="fas fa-building"></i>
+            </div>
+            <div class="morph-rings">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+                <div class="ring ring-3"></div>
+            </div>
+        </div>
+        
+        <!-- Text -->
+        <div class="morph-text">
+            <div class="company-name">
+                <span data-text="Chennai">Chennai</span>
+                <span data-text="Property">Property</span>
+                <span data-text="Consultant" class="gold">Consultant</span>
+            </div>
+        </div>
+        
+        <!-- Elegant Progress -->
+        <div class="elegant-progress">
+            <div class="progress-track">
+                <div class="progress-thumb"></div>
+            </div>
+            <div class="progress-ends">
+                <span>0%</span>
+                <span>100%</span>
+            </div>
+        </div>
+        
+        <!-- Tagline -->
+        <p class="tagline">Premium Real Estate Solutions</p>
+        
+    </div>
+</div>
+
+    
+    <!-- Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+
+    <!-- Back to Top -->
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Header -->
+    <header class="main-header" id="header">
+        <a href="#" class="logo">
+            <span class="logo-icon"><i class="fas fa-building"></i></span>
+            <span class="logo-text">Chennai Property Consultant</span>
+        </a>
+        <nav class="desktop-nav" id="desktopNav">
+            <a href="#home" class="nav-link active" data-section="home">Home</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#services" class="nav-link" data-section="services">Services</a>
+            <a href="#properties" class="nav-link" data-section="properties">Properties</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+        <a href="#enquiry" class="cta">
+            <span>Get Consultation</span>
+            <i class="fas fa-arrow-right"></i>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span class="hamburger">
+                <span class="line line1"></span>
+                <span class="line line2"></span>
+                <span class="line line3"></span>
+            </span>
+        </button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#properties" class="mobile-nav-link">Properties</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+            <a href="#enquiry" class="mobile-cta">Get Consultation</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge animate-item">
+                <i class="fas fa-award"></i>
+                <span>Trusted Since 2011</span>
+            </div>
+            <h1 class="hero-title animate-item">
+                <span class="title-line">Premium Real Estate</span>
+                <span class="title-line highlight">Consultant in Chennai</span>
+            </h1>
+            <p class="hero-subtitle animate-item">Plots • Villas • Commercial Properties • Land Parcels</p>
+            <div class="hero-buttons animate-item">
+                <a href="#properties" class="btn btn-primary">
+                    <span>View Listings</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#enquiry" class="btn btn-secondary">
+                    <span>List Your Property</span>
+                    <i class="fas fa-plus"></i>
+                </a>
+            </div>
+            <div class="hero-stats animate-item">
+                <div class="hero-stat">
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-label">Properties Sold</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="stat-number" data-count="1000">0</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll Down</span>
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image animate-on-scroll" data-animation="slide-right">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=80" alt="Chennai Real Estate Office">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">12+</span>
+                        <span class="exp-text">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content animate-on-scroll" data-animation="slide-left">
+                    <div class="section-tag">
+                        <span class="tag-line"></span>
+                        <span>About Us</span>
+                    </div>
+                    <h2 class="section-title">Your Trusted Property Partner in Chennai</h2>
+                    <p class="about-text">Chennai Property Consultant is a Real Estate Consultant Company which helps you in BUYING, SELLING AND MANAGING PROPERTIES. We at CPC wanted to provide QUALITY CONSULTATION SERVICES to peoples requirements.</p>
+                    <p class="about-text">Chennai Property consultant was started in the year 2023 with an 12+ years of experience in DEVELOPING and MARKETING of Residential Plots, Villas and Apartments.</p>
+                    <p class="about-text">Our deep understanding of local documentation, legal transparency, and market trends ensures that your investment in Chennai is secure and profitable. Whether it's a beach house on ECR or a commercial plot in OMR, we bring you the finest options.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>DTCP & CMDA Approved</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Legal Transparency</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Best Market Rates</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>End-to-End Support</span>
+                        </div>
+                    </div>
+                    <a href="#enquiry" class="btn btn-primary">
+                        <span>Consult Now</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card animate-on-scroll" data-animation="fade-up">
+                    <div class="stat-icon"><i class="fas fa-handshake"></i></div>
+                    <h3 class="stat-count" data-count="500">0</h3>
+                    <p>Deals Closed</p>
+                </div>
+                <div class="stat-card animate-on-scroll" data-animation="fade-up" data-delay="100">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="stat-count" data-count="1000">0</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="stat-card animate-on-scroll" data-animation="fade-up" data-delay="200">
+                    <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+                    <h3 class="stat-count" data-count="12">0</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-card animate-on-scroll" data-animation="fade-up" data-delay="300">
+                    <div class="stat-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3 class="stat-count" data-count="50">0</h3>
+                    <p>Locations Covered</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fade-up">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>Our Services</span>
+                </div>
+                <h2 class="section-title">What We Offer</h2>
+                <p class="section-subtitle">Comprehensive real estate solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll" data-animation="fade-up">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Buy Property</h3>
+                    <p>Find your dream home from our curated collection of premium properties across Chennai.</p>
+                    <a href="#enquiry" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card animate-on-scroll" data-animation="fade-up" data-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>Sell Property</h3>
+                    <p>Get the best value for your property with our expert marketing and negotiation skills.</p>
+                    <a href="#enquiry" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card animate-on-scroll" data-animation="fade-up" data-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Investment Advisory</h3>
+                    <p>Strategic guidance for maximum returns on your real estate investments.</p>
+                    <a href="#enquiry" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card animate-on-scroll" data-animation="fade-up" data-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Legal Assistance</h3>
+                    <p>Complete documentation and legal verification for hassle-free transactions.</p>
+                    <a href="#enquiry" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card animate-on-scroll" data-animation="fade-up" data-delay="400">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Property Management</h3>
+                    <p>Professional management services to maintain and enhance property value.</p>
+                    <a href="#enquiry" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="service-card animate-on-scroll" data-animation="fade-up" data-delay="500">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3>Loan Assistance</h3>
+                    <p>We help you secure the best home loan deals from leading banks.</p>
+                    <a href="#enquiry" class="service-link">
+                        <span>Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="properties-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fade-up">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>Featured Listings</span>
+                </div>
+                <h2 class="section-title">Premium Properties</h2>
+                <p class="section-subtitle">Handpicked properties for discerning buyers</p>
+            </div>
+
+            <!-- Property Filter -->
+            <div class="property-filter animate-on-scroll" data-animation="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="plot">Plots</button>
+                <button class="filter-btn" data-filter="apartment">Apartments</button>
+                <button class="filter-btn" data-filter="villa">Villas</button>
+            </div>
+
+            <!-- Properties Grid -->
+            <div class="properties-grid" id="propertiesGrid">
+                
+                <!-- Property 1 -->
+                <div class="prop-card animate-on-scroll" data-animation="fade-up" data-category="plot">
+                    <div class="prop-image">
+                        <img src="1.webp" alt="Plot in Padappai" loading="lazy">
+                        <div class="prop-badge">DTCP Approved</div>
+                        <div class="prop-overlay">
+                            <a href="#enquiry" class="prop-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="prop-card-content">
+                        <div class="prop-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Padappai, Chennai</span>
+                        </div>
+                        <h3>1454 Sq.Ft Plot</h3>
+                        <div class="prop-price">₹7.27 Lacs</div>
+                        <ul class="prop-features">
+                            <li><i class="fas fa-check"></i> 3.5km - Velammal CBSE School</li>
+                            <li><i class="fas fa-check"></i> 6km - Padappai Main Junction</li>
+                            <li><i class="fas fa-check"></i> 10km - Kilambakkam Bus Terminus</li>
+                        </ul>
+                        <a href="#enquiry" class="prop-enquiry-btn">
+                            <span>Enquire Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="prop-card animate-on-scroll" data-animation="fade-up" data-delay="100" data-category="apartment">
+                    <div class="prop-image">
+                        <img src="2.webp" alt="1 BHK Apartment" loading="lazy">
+                        <div class="prop-badge">Gated Community</div>
+                        <div class="prop-overlay">
+                            <a href="#enquiry" class="prop-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="prop-card-content">
+                        <div class="prop-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Aranvoyal, Chennai</span>
+                        </div>
+                        <h3>1 BHK Apartment (700 Sq.Ft)</h3>
+                        <div class="prop-price">₹17 Lacs</div>
+                        <ul class="prop-features">
+                            <li><i class="fas fa-check"></i> 25 Mins from upcoming Metro</li>
+                            <li><i class="fas fa-check"></i> Bus Stand at 900 Mtrs</li>
+                            <li><i class="fas fa-check"></i> Railway Station at 1.5 Km</li>
+                        </ul>
+                        <a href="#enquiry" class="prop-enquiry-btn">
+                            <span>Enquire Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="prop-card animate-on-scroll" data-animation="fade-up" data-delay="200" data-category="plot">
+                    <div class="prop-image">
+                        <img src="3.webp" alt="North Facing Plot" loading="lazy">
+                        <div class="prop-badge">North Facing</div>
+                        <div class="prop-overlay">
+                            <a href="#enquiry" class="prop-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="prop-card-content">
+                        <div class="prop-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Padappai, Chennai</span>
+                        </div>
+                        <h3>2118 Sq.Ft Plot</h3>
+                        <div class="prop-price">₹10.6 Lacs</div>
+                        <ul class="prop-features">
+                            <li><i class="fas fa-check"></i> DTCP Approved</li>
+                            <li><i class="fas fa-check"></i> Clear Titles</li>
+                            <li><i class="fas fa-check"></i> Immediate Registration</li>
+                        </ul>
+                        <a href="#enquiry" class="prop-enquiry-btn">
+                            <span>Enquire Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Property 4 -->
+                <div class="prop-card animate-on-scroll" data-animation="fade-up" data-delay="300" data-category="plot">
+                    <div class="prop-image">
+                        <img src="4.webp" alt="Mogappair West Plots" loading="lazy">
+                        <div class="prop-badge">CMDA Approved</div>
+                        <div class="prop-overlay">
+                            <a href="#enquiry" class="prop-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="prop-card-content">
+                        <div class="prop-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Mogappair West, Chennai</span>
+                        </div>
+                        <h3>Mogappair West Plots</h3>
+                        <div class="prop-price">₹76 Lacs - ₹90 Lacs</div>
+                        <ul class="prop-features">
+                            <li><i class="fas fa-check"></i> 690 Sq.Ft & 1200 Sq.Ft Options</li>
+                            <li><i class="fas fa-check"></i> 2 Mins from 7H Bus Depot</li>
+                            <li><i class="fas fa-check"></i> Grahatham Patta</li>
+                        </ul>
+                        <a href="#enquiry" class="prop-enquiry-btn">
+                            <span>Enquire Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Property 5 -->
+                <div class="prop-card animate-on-scroll" data-animation="fade-up" data-delay="400" data-category="villa">
+                    <div class="prop-image">
+                        <img src="5.webp" alt="1 BHK Villa" loading="lazy">
+                        <div class="prop-badge">Villa</div>
+                        <div class="prop-overlay">
+                            <a href="#enquiry" class="prop-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="prop-card-content">
+                        <div class="prop-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Aranvoyal, Chennai</span>
+                        </div>
+                        <h3>1 BHK Villa</h3>
+                        <div class="prop-price">₹18.5 Lacs</div>
+                        <ul class="prop-features">
+                            <li><i class="fas fa-check"></i> Spacious Apartments & Villa</li>
+                            <li><i class="fas fa-check"></i> Gated Community Amenities</li>
+                            <li><i class="fas fa-check"></i> 25 Mins from upcoming Metro</li>
+                        </ul>
+                        <a href="#enquiry" class="prop-enquiry-btn">
+                            <span>Enquire Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Property 6 -->
+                <div class="prop-card animate-on-scroll" data-animation="fade-up" data-delay="500" data-category="plot">
+                    <div class="prop-image">
+                        <img src="6.webp" alt="Minjur Plot" loading="lazy">
+                        <div class="prop-badge">Near Ring Road</div>
+                        <div class="prop-overlay">
+                            <a href="#enquiry" class="prop-view-btn">
+                                <i class="fas fa-eye"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="prop-card-content">
+                        <div class="prop-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Minjur, Chennai</span>
+                        </div>
+                        <h3>600 Sq.Ft Plot</h3>
+                        <div class="prop-price">₹4.2 Lacs</div>
+                        <ul class="prop-features">
+                            <li><i class="fas fa-check"></i> 1 Min - Peripheral Ring Road</li>
+                            <li><i class="fas fa-check"></i> 5 Mins - Minjur Bus Terminus</li>
+                            <li><i class="fas fa-check"></i> 15 Mins - Minjur Railway Station</li>
+                        </ul>
+                        <a href="#enquiry" class="prop-enquiry-btn">
+                            <span>Enquire Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sold Out Section -->
+    <section id="sold-out" class="sold-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fade-up">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>Success Stories</span>
+                </div>
+                <h2 class="section-title">Sold Out Properties</h2>
+                <p class="section-subtitle">Recently completed successful transactions</p>
+            </div>
+            <div class="sold-grid">
+                <div class="sold-card animate-on-scroll" data-animation="fade-up">
+                    <div class="sold-badge-ribbon">SOLD</div>
+                    <div class="sold-image">
+                        <img src="7.webp" alt="Sold Property Perambur" loading="lazy">
+                    </div>
+                    <div class="sold-content">
+                        <h3>Residential Project</h3>
+                        <p class="sold-location"><i class="fas fa-map-marker-alt"></i> Perambur, Chennai</p>
+                        <p class="sold-desc">High appreciation project successfully delivered.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fade-up">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>Testimonials</span>
+                </div>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Excellent service! They helped us find our dream plot in Padappai. Very professional and transparent throughout the process."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>Plot Owner, Padappai</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Great experience selling my property. Got the best market rate and the documentation was handled smoothly."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">PS</div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Seller, Mogappair</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Invested in their recommended project 3 years ago. Property value has doubled! Best investment decision."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AV</div>
+                        <div class="author-info">
+                            <h4>Arun Venkat</h4>
+                            <p>Investor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-nav">
+                <button class="slider-btn prev" id="prevTestimonial"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="slider-btn next" id="nextTestimonial"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enquiry Section -->
+    <section id="enquiry" class="enquiry-section">
+        <div class="container">
+            <div class="enquiry-wrapper">
+                <div class="enquiry-info animate-on-scroll" data-animation="slide-right">
+                    <div class="section-tag">
+                        <span class="tag-line"></span>
+                        <span>Get In Touch</span>
+                    </div>
+                    <h2 class="section-title">Let's Find Your Perfect Property</h2>
+                    <p>Fill out the form and our expert consultants will get back to you within 24 hours.</p>
+                    <div class="enquiry-features">
+                        <div class="enquiry-feature">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 98400 12362</p>
+                            </div>
+                        </div>
+                        <div class="enquiry-feature">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>chennaipropconsultant@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="enquiry-feature">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>Nolambur, Ambattur, Chennai</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="enquiry-form-wrapper animate-on-scroll" data-animation="slide-left">
+                    <form id="enquiryForm" class="enquiry-form">
+                        <h3>Consult Our Experts</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Full Name *</label>
+                            <span class="input-icon"><i class="fas fa-user"></i></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder=" " required>
+                            <label for="phone">Phone Number *</label>
+                            <span class="input-icon"><i class="fas fa-phone"></i></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" ">
+                            <label for="email">Email Address</label>
+                            <span class="input-icon"><i class="fas fa-envelope"></i></span>
+                        </div>
+                        <div class="form-group">
+                            <select id="interest" name="interest" required>
+                                <option value="" disabled selected></option>
+                                <option value="buying">Buying Property</option>
+                                <option value="selling">Selling Property</option>
+                                <option value="investment">Investment Advice</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <label for="interest">Interested In *</label>
+                            <span class="input-icon"><i class="fas fa-list"></i></span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <span class="btn-text">Send Inquiry</span>
+                            <span class="btn-loader"><i class="fas fa-spinner fa-spin"></i></span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll" data-animation="fade-up">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>Contact</span>
+                </div>
+                <h2 class="section-title">Connect With Us</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card animate-on-scroll" data-animation="fade-up">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Our Office</h3>
+                    <p>Chennai Property Consultant<br>Nolambur, Ambattur Industrial Estate<br>Chennai, Tamil Nadu, India</p>
+                </div>
+                <div class="contact-card animate-on-scroll" data-animation="fade-up" data-delay="100">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+919840012362">+91 98400 12362</a></p>
+                </div>
+                <div class="contact-card animate-on-scroll" data-animation="fade-up" data-delay="200">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:chennaipropconsultant@gmail.com">chennaipropconsultant@gmail.com</a></p>
+                </div>
+                <div class="contact-card animate-on-scroll" data-animation="fade-up" data-delay="300">
+                    <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Working Hours</h3>
+                    <p>Mon - Sat: 9:00 AM - 7:00 PM<br>Sunday: By Appointment</p>
+                </div>
+            </div>
+            <div class="map-wrapper animate-on-scroll" data-animation="fade-up">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.0152069847287!2d80.15186131482166!3d13.094616990774977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5263fb0ad34bcd%3A0x7b4a7ab1b1f0f5a5!2sNolambur%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1635000000000!5m2!1sen!2sin" 
+                    allowfullscreen="" 
+                    loading="lazy"
+                    title="Office Location">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/919840012362" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-logo">
+                        <i class="fas fa-building"></i>
+                        Chennai Property Consultant
+                    </h3>
+                    <p>Your trusted partner for premium real estate solutions in Chennai. Building dreams since 2011.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#enquiry">Buy Property</a></li>
+                        <li><a href="#enquiry">Sell Property</a></li>
+                        <li><a href="#enquiry">Investment Advisory</a></li>
+                        <li><a href="#enquiry">Legal Assistance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Nolambur, Chennai</li>
+                        <li><i class="fas fa-phone"></i> +91 98400 12362</li>
+                        <li><i class="fas fa-envelope"></i> chennaipropconsultant@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Chennai Property Consultant. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-icon"><i class="fas fa-check-circle"></i></div>
+        <div class="toast-content">
+            <h4 id="toastTitle">Success!</h4>
+            <p id="toastMessage">Your message has been sent.</p>
+        </div>
+        <button class="toast-close" id="toastClose"><i class="fas fa-times"></i></button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
